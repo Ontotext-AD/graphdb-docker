@@ -20,7 +20,7 @@ This is described in the table bellow:
 | Configuration           | /opt/graphdb/home/conf       | /usr/share/graphdb/conf     |
 | Data          | /opt/graphdb/home/data       | /var/lib/graphdb/data     |
 | Work           | /opt/graphdb/home/work       | /var/lib/graphdb/work     |
-| Server files import           | /root/graphdb-home       | /var/lib/graphdb/imports     |
+| Server files import           | /root/graphdb-import       | /var/lib/graphdb/imports     |
 | JDBC driver jar files           | /opt/graphdb/dist/lib/jdbc       | /var/lib/graphdb/jdbc-driver     |
 | Logs           | /opt/graphdb/home/logs       | /var/log/graphdb     |
 
