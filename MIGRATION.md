@@ -44,6 +44,8 @@ These steps assume that the data volume used for graphdb is called `graphdb-data
     chmod -R a+r /path/to/graphdb-imports
     ```
 5. If using custom JDBC drivers, make sure the drivers are mounted at the correct location and are readable
+6. If using Ontop repositories, update file paths in their `config.ttl` files. Specifically, check the paths to the
+   `obda` and the onto properties files.
    
 If using bind mounts, make sure the permissions on the host directories and files allow the `graphdb` user to read and 
 write to them.

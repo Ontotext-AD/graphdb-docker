@@ -21,7 +21,7 @@ ENV graphdb__workbench__importDirectory="/var/lib/graphdb/imports" \
     graphdb__home__data="/var/lib/graphdb/data" \
     graphdb__home__work="/var/lib/graphdb/work" \
     graphdb__ontop__jdbc__path="/var/lib/graphdb/jdbc-driver" \
-    graphdb__home__logs="/var/log/graphdb" \
+    graphdb__home__logs="/var/log/graphdb"
 
 ENV graphdb__workbench__serverinfo="false" \
     graphdb__distribution="docker"
